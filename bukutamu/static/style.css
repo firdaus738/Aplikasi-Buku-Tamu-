@@ -1,0 +1,137 @@
+body{
+    font-family: poppins, sans-serif;
+    background-image: url("/static/fotobktm.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+h2{
+    text-align: center;
+    color: #ffee00;
+    margin-top: 50px;
+} 
+p{
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+#contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+.container {
+    width: 70%;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin-top: 50px;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.form {
+    margin-bottom: 1.5rem;
+}
+
+.form input,
+.form textarea {
+    background-color: rgb(36, 36, 36);
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #ffee00;
+    resize: vertical;
+    color: #fff;
+    font-size: 14px;
+}
+.btn {
+    background-color: #ffee00;
+    color: #000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn:hover {
+    background-color: #ffdd00; 
+    transform: scale(1.05);
+    box-shadow: #ffee00;
+    transition: all 0.5s ease;
+}
+.btn:active {
+    transform: scale(0.97);
+}
+.fotoku{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    text-align: center;
+}
+.fotoku img{
+    width: 350px;
+    height: auto;
+    border-radius: 50% ;
+    border: 1px solid #ffee00;
+}
+.fotoku p{
+    font-weight: 10px;
+    margin-top: 10px;
+    color: #ffee00;
+    font-size: 18px;
+}
+
+.semua-pesan {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-top: 20px;
+}
+
+.pesan-box {
+    width: 60%;
+    margin: 15px auto;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #ffee00;
+    backdrop-filter: blur(3px);
+    animation: fadeIn 0.5s ease;
+}
+
+.pesan-box .pesan {
+    font-size: 18px;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 10px;
+}
+
+.pesan-box .nama {
+    text-align: center;
+    color: #ffee00;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

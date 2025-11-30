@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bukutamu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    
+    <div class="container">
+    <form id="contact-form" method="POST" action="/">
+    <h2> Buku Tamu</h2>
+    <p>Silakan tinggalkan pesan dan kesan kamu dibawah sini!!!</p>
+    <div class="form">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="nama" required />
+    </div>
+       <div class="form">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+    </div>
+    <div class="form">
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="5" required ></textarea>
+    </div>
+    <button type="submit" class="btn">Kirim Pesan</button>
+    </form>
+    <div class="fotoku">
+      <img src="{{ url_for('static', filename='main.png') }}" alt="main">
+      <p>Muhammad Firdaus Abdurrohim</p>
+    </div>
+    </div>
+
+    <h2>Pesan Masuk</h2>
+
+    {% for p in pesan_list %}
+    <div class="pesan-box">
+        <p class="pesan">"{{ p.pesan }}"</p>
+        <hr>
+        <p class="nama">- {{ p.nama }}</p>
+    </div>
+    {% endfor %}
+
+</body>
+</html>
